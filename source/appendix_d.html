@@ -1,169 +1,78 @@
-<h2 class="chapter">附录 D　工具与清单</h2>
+<h2 class="chapter">附录 D　可证伪登记簿</h2>
 
-<p class="lead">本附录把第 17 章的五条设计原则转成可操作的工具：一张适用范围表、一张问题诊断表、一份可复制的工作表、两个应用示例，以及发布前自检。<b>这些是待验证的工作工具，不是经过验证的标准流程。</b>它们的用法是替你问对问题，最终判断仍由你的实验做出。</p>
+<p class="lead">本附录是本书的“承诺书”：凡正文中提出的可检验预言，都在此登记指标、判据、时点与混杂因素。采用只追加、不改写的方式维护。本书完成时，这些条目大多尚无结果——这不是缺陷，而是设计：它们的作用是让这本书的未来可被追责。</p>
 
-<h3>D.1　先知道边界：这套框架能解释什么、不能解释什么</h3>
+<h3>D.1　登记格式</h3>
 
-<p>一个工具最先要交代的是它<b>不</b>适用的地方。下表是对三个真实现象做压力测试后的结果：能解释的、只能部分解释的、完全不能解释的，分开列。</p>
+<div class="define"><span class="bt">格式　登记五元组</span>
+每条登记包含：<b>(P)</b> 预言的精确陈述；<b>(m)</b> 所需指标；<b>(θ)</b> 成功／失败判据；<b>(t)</b> 计划核对时点；<b>(c)</b> 可能的混杂因素。<b>缺少任一项者，在本书中不构成可检验命题。</b></div>
 
-<table class="nat">
-<caption class="cap"><b>表 D.1　框架的适用范围（压力测试结果）</b></caption>
-<tr><th class="l">解释力</th><th class="l">现象</th><th class="l">框架给出什么</th><th class="l">框架止步于何处</th></tr>
-<tr><td class="l">能解释（★★★★）</td><td class="l">系统为什么会遗忘</td><td class="l">容量约束 + 干扰（第 4—5 章）</td><td class="l">—</td></tr>
-<tr><td class="l">能解释（★★★★）</td><td class="l">为什么出现位置偏差</td><td class="l">有限容量 + 注意力竞争（第 7 章）</td><td class="l">不能判定四个机制各自的贡献比</td></tr>
-<tr><td class="l">能解释（★★★★）</td><td class="l">为什么存在多个时间尺度</td><td class="l">“既要适应又要稳定”的数学解（第 6 章）</td><td class="l">不能推出具体时间常数的数值</td></tr>
-<tr><td class="l">部分解释（★★★）</td><td class="l">模型部署后变得“冷漠”或失真</td><td class="l">容量提升 + 干扰增多，迫使降低信息增益</td><td class="l">训练目标（如 RLHF）对行为的改造，框架不覆盖</td></tr>
-<tr><td class="l">部分解释（★★★）</td><td class="l">高强度学习后的“身份变化”</td><td class="l">压缩过程与吸引子移动（第 9 章）</td><td class="l">“为什么选择性地压这一部分、留那一部分”，框架不回答</td></tr>
-<tr><td class="l">部分解释（★★★）</td><td class="l">梦中的荒谬组合为何有时启发创意</td><td class="l">随机性提供创意的<b>必要条件</b>（第 10 章）</td><td class="l">“为什么某个组合恰好有用”，框架不提供充分条件</td></tr>
-<tr><td class="l">不能解释（★）</td><td class="l">为什么某条知识对我有意义、另一条没有</td><td class="l">—</td><td class="l">需要价值论，超出信息论范围</td></tr>
-<tr><td class="l">不能解释（★）</td><td class="l">为什么忘掉的恰是“我想忘的”</td><td class="l">—</td><td class="l">需要目标与动机模型，框架未提供</td></tr>
-<tr><td class="l">不能解释（★）</td><td class="l">梦的具体内容为何包含截至 2026 年 10 月的经历</td><td class="l">—</td><td class="l">需要神经计算细节，框架只说“有重放”</td></tr>
-</table>
-<div class="datasrc"><b>性质：</b>适用范围表。证据等级 C（压力测试为本书自评）；<b>数据来源：</b>本书自评的压力测试结果，无外部评分（本书构造 C）。<b>注释：</b>本表是<b>实用性边界</b>：如果你的问题落在“部分解释”或“不能解释”行，请把框架当作提问工具，而不是答案来源。把它当成能解释一切的理论，是使用它的最大方式。</div>
-
-<img class="fig" src="assets/svg/fig16-scope.svg" alt="框架的适用范围">
-
-<div class="cap"><b>图 D.1　框架的适用范围</b>。上：能解释（遗忘、位置偏差、多时间尺度）；中：部分解释（模型“冷漠”、身份变化、梦的创意）；下：不能解释（意义、选择性遗忘、梦的具体内容）。<b>若你的问题落在最下一行，本框架不适用。</b></div>
-
-<h3>D.2　系统诊断：先判断问题类型</h3>
+<h3>D.2　登记条目</h3>
 
 <table class="nat">
-<caption class="cap"><b>表 D.2　问题类型诊断表</b></caption>
-<tr><th class="l">观察到的现象</th><th class="l">可能的问题类型</th><th class="l">优先干预</th></tr>
-<tr><td class="l">随轮次缓慢偏离目标，且早期信息仍可检索</td><td class="l">偏置型漂移（第 8.4 节）</td><td class="l">降低每轮偏置：显式重述、目标锚定</td></tr>
-<tr><td class="l">某条信息完全找不到了</td><td class="l">容量溢出或覆盖改写</td><td class="l">扩容或分层存储</td></tr>
-<tr><td class="l">信息还在，但检索不到</td><td class="l">检索失败（第 4.6 节）</td><td class="l">改线索、补上下文，而非扩容</td></tr>
-<tr><td class="l">新任务学会了，旧任务垮了</td><td class="l">灾难性遗忘</td><td class="l">降低学习率、隔离通道、重放</td></tr>
-<tr><td class="l">长期部署后行为漂移、校准变差</td><td class="l">缺乏离线重组</td><td class="l">考虑 D4（离线重组）</td></tr>
-<tr><td class="l">对热点反应快、对关键约束迟钝</td><td class="l">显著性判据错误（第 13.5 节）</td><td class="l">重新设计显著性加权</td></tr>
+<caption class="cap"><b>表 D.1　可证伪登记簿（截至本书完成）</b></caption>
+<tr><th class="l">编号</th><th class="l">(P) 预言</th><th class="l">(m) 指标</th><th class="l">(θ) 判据</th><th class="l">(t) 时点</th><th class="l">(c) 混杂</th></tr>
+<tr><td class="l">P1</td><td class="l">控制“覆盖次数”后，位置—准确度曲线塌缩为单一曲线（第 7.6 节）</td><td class="l">不同序列长度下的归一化准确度曲线</td><td class="l">曲线互相重合（拟合优度显著优于不控制）</td><td class="l">提出后 2 年内</td><td class="l">位置编码差异；任务类型</td></tr>
+<tr><td class="l">P2</td><td class="l">改变位置编码会使 U 形低谷位置移动（第 7.6 节）</td><td class="l">低谷相对位置</td><td class="l">低谷位置随编码方案单调变化</td><td class="l">2 年内</td><td class="l">训练长度分布</td></tr>
+<tr><td class="l">P3</td><td class="l">有效秩随长度饱和，且饱和点与偏差出现点相关（第 7.6 节）</td><td class="l">rank<sub>eff</sub>(<i>K</i>)、偏差上升点</td><td class="l">两指标同序出现</td><td class="l">2 年内</td><td class="l">层数选择；序列内容</td></tr>
+<tr><td class="l">P4</td><td class="l">无偏置干预下，漂移随轮次呈平方根增长（第 8.7 节）</td><td class="l">状态—初始距离随轮次曲线</td><td class="l">双对数斜率约 0.5</td><td class="l">2 年内</td><td class="l">状态距离的度量方式</td></tr>
+<tr><td class="l">P5</td><td class="l">扩容使 <i>n</i><sub>c</sub> 线性增长，降偏置使 <i>n</i><sub>c</sub> 平方增长（第 8.7 节）</td><td class="l">两种干预下的 <i>n</i><sub>c</sub></td><td class="l">标度指数分别为 1 与 2（近似）</td><td class="l">2 年内</td><td class="l">“目标可辨认”的判定标准</td></tr>
+<tr><td class="l">P6</td><td class="l">“检索失败”与“容量溢出”对线索干预的响应不同（第 8.7 节）</td><td class="l">换线索 vs 扩容下的恢复率</td><td class="l">存在只能由换线索恢复的情形</td><td class="l">2 年内</td><td class="l">任务设计</td></tr>
+<tr><td class="l">P7</td><td class="l">容量—干扰曲线呈指数形态，而非线性或对数（第 5.5 节）</td><td class="l"><i>C</i><sub>eff</sub> 随干扰的曲线</td><td class="l">指数拟合显著优于线性／对数（如 AIC）</td><td class="l">3 年内</td><td class="l">干扰强度的操作定义</td></tr>
+<tr><td class="l">P8</td><td class="l">显著性加权重放优于均匀重放（第 17.4 节）</td><td class="l">加权重放 vs 均匀重放的长期表现</td><td class="l">加权组在长期一致性上显著更优</td><td class="l">3 年内</td><td class="l">显著性估计质量</td></tr>
+<tr><td class="l">P9</td><td class="l">插入离线重组阶段改善泛化并减少灾难性遗忘（第 17.5 节）</td><td class="l">泛化误差、旧任务遗忘率、事实可靠性</td><td class="l">泛化与遗忘改善，且事实可靠性不显著下降</td><td class="l">3—5 年内</td><td class="l">重组强度；评估任务选择</td></tr>
+<tr><td class="l">P10</td><td class="l">多通道容量存在可测的子模性损失 <i>Δ</i> > 0（第 5.6 节）</td><td class="l">单通道与联合通道的有效容量</td><td class="l"><i>Δ</i> 显著大于测量噪声</td><td class="l">3 年内</td><td class="l">容量估计方法</td></tr>
+<tr><td class="l">P11</td><td class="l">存在一个最优的离线探索强度，超过它性能下降（第 10.15 节）</td><td class="l">探索强度—性能曲线</td><td class="l">曲线呈单峰且在两端下降</td><td class="l">3—5 年内</td><td class="l">“探索强度”的操作定义</td></tr>
+<tr><td class="l">P12</td><td class="l">情感／显著性若不可还原为奖励或预测误差，则需给地图新增一条轴（第 16.6／14.7 节）</td><td class="l">显著性对信息论量的可解释比例</td><td class="l">剩余方差不随模型复杂度下降而收敛</td><td class="l">5 年内</td><td class="l">模型的容量</td></tr>
 </table>
-<div class="datasrc"><b>性质：</b>诊断表。证据等级 C（工作工具）；<b>数据来源：</b>本书构造的诊断规则，依据为第 4—9 章的机制（本书构造 C）。<b>注释：</b>“优先干预”是排序建议，不是唯一解。使用本表前，先看表 D.1：如果你的现象落在“不能解释”行，本表不适用。</div>
+<div class="datasrc"><b>性质：</b>可证伪登记簿。证据等级 C（登记）；<b>数据来源：</b>本书登记，条目为 append-only；跨域盲测登记见 <code>docs/跨域盲测登记.md</code>（本书构造 C）。<b>注释：</b>“时点”是本书建议的核对窗口，不是硬性截止；任何一项在时点到达时若无数据，应记为“不可判定”，并追加原因，<b>不得删除原条目</b>。</div>
 
-<img class="fig" src="assets/svg/fig17-design-tree.svg" alt="设计决策树">
+<img class="fig" src="assets/svg/figE-timeline.svg" alt="可证伪登记簿的时间线">
 
-<div class="cap"><b>图 D.2　设计决策树：从现象到干预</b>。四个常见现象分别对应四类问题与优先干预。<b>每一步都必须先写下“失败会是什么样”再动手</b>（附录 工具与清单.4 工作表的第 5 步）。</div>
+<div class="cap"><b>图 D.1　可证伪登记簿的时间线</b>。P1—P12 按建议核对窗口分组：位置偏差与漂移标度（P1—P6）建议 2 年内核对；容量曲线与子模性、重放与离线重组（P7—P10）建议 3 年内；探索强度与显著性可还原性（P11—P12）建议 5 年内。<b>窗口是建议，不是硬性截止。</b></div>
 
-<h3>D.3　设计原则检查单</h3>
+<h3>D.3　维护规则</h3>
 
-<div class="define"><span class="bt">D1　主动信息管理</span>
-□ 是否为每个信息项估计了“剩余价值”而非仅按新旧排序？<br>
-□ 是否能在容量不足时，按价值而非新近性丢弃？<br>
-□ 价值估计本身的噪声是否被监控？（否则会丢错信息）<br>
-□ 在任务相关性弱的场景下，是否验证过 D1 不会适得其反？</div>
-
-<div class="define"><span class="bt">D2　冷热分层</span>
-□ 是否按访问频率与稳定性把信息分到快／中／慢三层？<br>
-□ 层间转移是否由显著性（而非时间先后）驱动？<br>
-□ 是否评估过分层引入的“转移延迟”在一次性任务上的代价？</div>
-
-<div class="define"><span class="bt">D3　显著性驱动的重放</span>
-□ 重放是否针对“容易被覆盖”的项，而非全部历史？<br>
-□ 显著性排序是否经过校准（而非仅凭新奇度）？<br>
-□ 是否对照过均匀重放与加权重放的效果？</div>
-
-<div class="define"><span class="bt">D4a　离线重组阶段（第 11、18 章）</span>
-□ 是否有一个周期性切断外部输入、提高表示熵的阶段？<br>
-□ 重组结果是否先经过筛选再写回长期结构？<br>
-□ 是否监控事实可靠性，以防幻觉性关联被固化？<br>
-□ 是否评估过重组带来的“顿悟”收益是否稳定？</div>
-
-<div class="define"><span class="bt">D4b　离线对账阶段（第 12、22 章）</span>
-□ 是否有只追加、不改写的日志，且账本每一条都能指回一条日志？<br>
-□ 整合时是否逐条对真值核对，而不是只做去重与合并？<br>
-□ 无法核对的条目是否被<b>显式标为“未核”</b>，而不是被当作事实继续使用？<br>
-□ 是否报告了“被推翻却仍在账本里”的比例（滞后长度等于 cadence）？<br>
-□ 是否有人负责在落地前逐条拒绝？（可审核不等于被审核过）</div>
-
-<div class="define"><span class="bt">D5　元认知调度</span>
-□ 是否维护了对“当前任务所需容量”的估计？<br>
-□ 是否据此动态调整压缩强度与学习率？<br>
-□ 当估计显示容量将不足时，是否主动降低写入速率（而非被动覆盖）？<br>
-□ 是否检查过估计滞后是否引入振荡？</div>
-
-<h3>D.4　快速诊断工作表（可复制）</h3>
-
-<p>把下面这张表抄进你的实验记录本，按步填写。<b>每一步都要写下“依据”，否则它就只是一张问卷。</b></p>
-
-<table class="nat">
-<caption class="cap"><b>表 D.3　快速诊断工作表</b></caption>
-<tr><th class="l">步骤</th><th class="l">问题</th><th class="l">你要填的</th><th class="l">判据／依据</th></tr>
-<tr><td class="l">0 定问题</td><td class="l">观察到什么？属于表 D.2 哪一行？</td><td class="l">现象 → 问题类型</td><td class="l">若不属于任何一行，回到表 D.1，可能超出框架</td></tr>
-<tr><td class="l">1 测容量</td><td class="l">容量压力有多大？干扰主要来自哪一类？</td><td class="l">容量预算、三类干扰的相对强度</td><td class="l">参照第 5.3 节；只做相对比较</td></tr>
-<tr><td class="l">2 分性质</td><td class="l">是偏置型还是随机型？</td><td class="l">偏移随轮次的标度（线性 vs √n）</td><td class="l">第 8.3 节；这决定干预方向</td></tr>
-<tr><td class="l">3 选干预</td><td class="l">对照 D1—D5，选 1—2 条</td><td class="l">选中的原则 + 理由</td><td class="l">不要一次改五条（否则无法归因）</td></tr>
-<tr><td class="l">4 设指标</td><td class="l">怎么判断它有效？</td><td class="l">指标、判据、对照条件</td><td class="l">参照附录 可证伪登记簿 的五元组格式</td></tr>
-<tr><td class="l">5 登记</td><td class="l">如果失败，失败会是什么样？</td><td class="l">失败模式 + 观测时点</td><td class="l">先写下失败条件，再开始实验</td></tr>
-</table>
-<div class="datasrc"><b>性质：</b>诊断工作表。证据等级 C（工作工具）；<b>数据来源：</b>本书构造的工作表，判据参照附录 C 的五元组格式（本书构造 C）。<b>注释：</b>第 5 步（先写失败条件）是这张表最重要的部分——它把“看看有没有变好”变成“什么情况下算它错了”。</div>
-
-<h3>D.5　两个应用示例（含框架止步处）</h3>
-
-<h4 class="arg">示例 A（框架可用）：一个长期部署的智能体“越来越健忘”</h4>
-<p><b>现象：</b>运行数月后，智能体对旧任务的表现下降，对近期任务正常。<b>诊断（表 D.2）：</b>旧任务垮了、近期正常 → 灾难性遗忘，而非容量溢出（旧信息仍可检索）。<b>性质（步骤 2）：</b>偏移随任务数近似线性 → 偏置型。<b>干预：</b>D3（显著性重放，针对易覆盖的旧任务）+ D5（元认知调度，降低写入速率）。<b>预测与失败模式（登记）：</b>若旧任务恢复，支持 D3；若引入重放后近期任务变差，说明显著性判据错误（第 13.5 节）。<b>框架在此可用。</b></p>
-
-<h4 class="arg">示例 B（框架止步）：高强度学习后的“身份变化”</h4>
-<p><b>现象：</b>长时间钻研后，人感到“像换了一个人”，且<b>某些旧记忆变得陌生、另一些依然亲切</b>。<b>框架给出：</b>容量压力 → 旧表示被压缩，吸引子移动（第 9 章）。<b>框架止步：</b>为什么是<b>这一部分</b>被压掉、<b>那一部分</b>被留下？框架只回答“压缩会发生”，不回答“压缩如何选择”。<b>这不是缺陷，而是边界：</b>选择性问题需要价值与注意力理论（表 D.1“部分解释”行）。<b>这一栏的用法：</b>用框架解释“为什么会变”，用别的理论解释“为什么这样变”。</p>
-
-<div class="datasrc"><b>性质：</b>应用示例表。证据等级 C（示例为本书构造）；<b>数据来源：</b>本书构造的两个示例，非实测案例（本书构造 C）。<b>注释：</b>两个示例刻意选了一正一反：一个说明工具能用，一个说明工具在哪里必须停下。只会说“能用”的工具，不值得信任。</div>
-
-<h3>D.6　发布前自检（针对本书自身）</h3>
-
-<table class="nat">
-<caption class="cap"><b>表 D.4　本书发布前的自检清单</b></caption>
-<tr><th class="l">检查项</th><th class="l">通过标准</th></tr>
-<tr><td class="l">术语一致性</td><td class="l">核心术语在各章定义一致，无同义混用</td></tr>
-<tr><td class="l">编号连续性</td><td class="l">公式、表、图编号连续，交叉引用有效</td></tr>
-<tr><td class="l">C 级标注</td><td class="l">所有示意量级均带“示意／量级”字样，且收入附录 数据与案例</td></tr>
-<tr><td class="l">反例呈现</td><td class="l">与主张不符的证据出现在正文，未被弱化</td></tr>
-<tr><td class="l">登记完整</td><td class="l">所有可检验预言均收入附录 可证伪登记簿，含五元组</td></tr>
-<tr><td class="l">无版本标签</td><td class="l">正文、元数据、封面不含版本号；日期为真实完成日期</td></tr>
-</table>
-<div class="datasrc"><b>性质：</b>发布前自检表。证据等级 A（流程）；<b>数据来源：</b>本书构建流程，逐项对应 <code>analysis/audit.py</code> 的自动校对（本书流程 A）。<b>注释：</b>本表对应构建流程中的自动校对（analysis/audit.py）；人工复核仍需进行。</div>
-
-<h3>D.7　使用声明</h3>
-
-<p>使用本附录清单时，请注意：它们来自一个<b>理论框架</b>，不是经过验证的实践标准。它们最合适的用法，是把“我该检查什么”具体化，然后<b>用你自己的实验结果去判断每一条是否真的有用</b>。如果某条在实践中无效，那正是本框架应当被修正的地方。</p>
-<h3>附录 工具与清单　数值实验：参数、结果与失败记录</h3>
-<p>本书正文引用了两组模拟。它们的作用不是“证明”，而是“让读者能自己跑一遍”。</p>
-<p><b>实验一：Hopfield 容量。</b> N=300，Hebbian 规则（对角线置零），随机 ±1 模式；每个 α 做 20 次试验，每次对每个模式做 20 次同步更新；测 |m|=|s·ξ|/N。种子 20261016。脚本 <code>analysis/exp_memory.py</code>。</p>
-<table class="nat">
-<tr><th class="l">α</th><th class="l">P</th><th class="l">|m|</th><th class="l">α</th><th class="l">P</th><th class="l">|m|</th></tr>
-<tr><td class="l">0.02</td><td class="l">6</td><td class="l">1.000</td><td class="l">0.16</td><td class="l">48</td><td class="l">0.910</td></tr>
-<tr><td class="l">0.04</td><td class="l">12</td><td class="l">1.000</td><td class="l">0.18</td><td class="l">54</td><td class="l">0.807</td></tr>
-<tr><td class="l">0.06</td><td class="l">18</td><td class="l">1.000</td><td class="l">0.20</td><td class="l">60</td><td class="l">0.679</td></tr>
-<tr><td class="l">0.08</td><td class="l">24</td><td class="l">1.000</td><td class="l">0.22</td><td class="l">66</td><td class="l">0.577</td></tr>
-<tr><td class="l">0.10</td><td class="l">30</td><td class="l">0.997</td><td class="l">0.24</td><td class="l">72</td><td class="l">0.501</td></tr>
-<tr><td class="l">0.12</td><td class="l">36</td><td class="l">0.987</td><td class="l">0.26</td><td class="l">78</td><td class="l">0.464</td></tr>
-<tr><td class="l">0.14</td><td class="l">42</td><td class="l">0.957</td><td class="l">0.28</td><td class="l">84</td><td class="l">0.426</td></tr>
-</table>
-<p><b>实验二：双时间尺度追踪。</b> 环境 = 稳定水平（中期 0.6→0.2）+ 快变成分（每 T 步翻转 ±0.4）+ 噪声 σ=0.5；步数 40000，取末段 1/3 的 MSE；单速率在 η∈{0.002…0.1} 取最优，双速率 η_slow=0.001、η_fast∈{0.02,0.05,0.1} 取最优。</p>
-<table class="nat">
-<tr><th class="l">T</th><th class="l">单速率 MSE</th><th class="l">双速率 MSE</th><th class="l">差值</th></tr>
-<tr><td class="l">200</td><td class="l">0.287</td><td class="l">0.276</td><td class="l">−0.011</td></tr>
-<tr><td class="l">500</td><td class="l">0.276</td><td class="l">0.266</td><td class="l">−0.010</td></tr>
-<tr><td class="l">1000</td><td class="l">0.261</td><td class="l">0.265</td><td class="l">+0.004</td></tr>
-<tr><td class="l">2000</td><td class="l">0.260</td><td class="l">0.262</td><td class="l">+0.002</td></tr>
-<tr><td class="l">5000</td><td class="l">0.251</td><td class="l">0.251</td><td class="l">0.000</td></tr>
-<tr><td class="l">10000</td><td class="l">0.251</td><td class="l">0.256</td><td class="l">+0.005</td></tr>
-</table>
-<p><b>失败记录（三条）：</b></p>
 <ol>
-<li><b>第一版双时间尺度实验设计错了。</b> 最初让慢层追“长期均值”，而目标均值为零，慢层等于在主动把预测拉向 0，结果双速率全面更差（MSE 0.10–0.50）。改用“稳定水平 + 快变成分 + 中期漂移”之后，才出现窄窗口优势。<b>这次修改是事后做的</b>，如实记录在此。</li>
-<li><b>容量曲线的“断崖”是视觉印象，不是结果。</b> 粗看像断崖，实测是斜坡（α=0.20 时仍有 0.68）。正文按“斜坡”写。</li>
-<li><b>没有做噪声扫描。</b> 双速率的优势可能在别的噪声水平下消失或放大；本书只测了 σ=0.5。这是缺口，不是结论。</li>
+<li><b>只追加，不改写。</b>已登记条目不得修改。若判据设错，追加“修订说明”并保留原条目。</li>
+<li><b>观测即记录。</b>一旦获得相关观测，必须记录“命中／落空／部分／不可判定”四态之一，并写出差异原因。</li>
+<li><b>分清预测与解释。</b>记录观测时，不得用事后解释覆盖原始预测。</li>
+<li><b>失败优先呈现。</b>若某条目落空，应在显著位置呈现，而非埋入附录。</li>
 </ol>
-<div class="box"><p><b>一句提醒：</b>这两组实验都只支持“在本书设定的模型内”的结论。它们能校准直觉，不能替代人类实验。</p></div>
 
-<h4>双时间尺度实验的完整网格（单速率 MSE）</h4>
+<h3>D.4　本书完成时的状态</h3>
+
+<p>截至本书完成，C.2 中所有条目均无观测结果。它们的状态是“已登记，待核对”。本书不预填任何结果。</p>
+
+<h3 id="secC-5">D.5　系列级外部登记接口与杀手实验（审查补充）</h3>
+<p class="lead">本附录此前把登记留在书内。为回应审查意见“缺乏外部、可公开评分的登记”，系列级外部登记已于 2026-10-16 建立；本书条目与之一一对应。</p>
+<ul>
+<li><b>外部登记库（系列级）：</b><a href="https://github.com/lyp0746/knowledge-tradeoffs">github.com/lyp0746/knowledge-tradeoffs</a></li>
+<li><b>跨域盲测登记：</b><code>docs/跨域盲测登记.md</code>（事前、可评分、append-only）</li>
+<li><b>最小可验证单元与杀手实验：</b><code>docs/最小可验证单元.md</code></li>
+<li><b>通俗读本：</b>《只能选两样》<code>popular/</code>（面向所有读者的入口）</li>
+</ul>
+<p><b>本书的杀手实验：</b>给定一个具体的记忆系统（生物或人工），若其遗忘曲线、干扰模式与巩固时间尺度<b>无法</b>被“有限容量 + 有损压缩 + 多时间尺度”同时解释，则“同约束”这一核心降级主张需要修改。注意：“三者机制不同”不构成反驳——本书记恰拒绝同构论；反驳必须针对“受同一组约束”。</p>
+<p>若本附录与外部登记不一致，以外部登记为准。</p>
+
+<h3 id="secC-6">D.6　2026—11 追加登记与当日核对（本节打破 C.4 的一句话）</h3>
+
+<p>C.4 说：截至本书完成，所有登记条目均无观测结果。本节要破坏这句话——<b>而且是应当被破坏的</b>。第 11 章引入了一条可以在写作期间就用替身实验核对的预言：它不依赖任何外部系统，只依赖一个可复算的模拟。按维护规则“观测即记录”，一旦有了观测，必须记录四态之一，不得埋进正文。<b>所以这里追加两条，并当场给出机制层的裁决。</b></p>
+
 <table class="nat">
-<tr><th class="l">η \ T</th><th class="l">200</th><th class="l">500</th><th class="l">1000</th><th class="l">2000</th><th class="l">5000</th><th class="l">10000</th></tr>
-<tr><td class="l">0.001</td><td class="l">0.407</td><td class="l">0.408</td><td class="l">0.397</td><td class="l">0.366</td><td class="l">0.292</td><td class="l">0.275</td></tr>
-<tr><td class="l">0.005</td><td class="l">0.403</td><td class="l">0.356</td><td class="l">0.313</td><td class="l">0.280</td><td class="l">0.256</td><td class="l">0.256</td></tr>
-<tr><td class="l">0.01</td><td class="l">0.380</td><td class="l">0.309</td><td class="l">0.283</td><td class="l">0.262</td><td class="l">0.253</td><td class="l">0.251</td></tr>
-<tr><td class="l">0.02</td><td class="l">0.330</td><td class="l">0.286</td><td class="l">0.264</td><td class="l">0.260</td><td class="l">0.251</td><td class="l">0.255</td></tr>
-<tr><td class="l">0.05</td><td class="l">0.287</td><td class="l">0.276</td><td class="l">0.261</td><td class="l">0.263</td><td class="l">0.258</td><td class="l">0.258</td></tr>
+<caption class="cap"><b>表 D.2　追加登记条目（P13—P15）</b></caption>
+<tr><th class="l">编号</th><th class="l">(P) 预言</th><th class="l">(m) 指标</th><th class="l">(θ) 判据</th><th class="l">(t) 时点</th><th class="l">(c) 混杂</th></tr>
+<tr><td class="l">P13</td><td class="l">对账的收益与可验证性成比例：Δ<i>a</i> ∝ <i>ρ</i>（第 12.3—12.4 节）</td><td class="l">Δ<i>a</i> 随 <i>ρ</i> 的斜率与线性度</td><td class="l">斜率显著为正，且线性拟合的残差小于斜率的三成</td><td class="l">1 年内（独立复现）</td><td class="l"><i>ρ</i> 的内生性；任务时效性的分布</td></tr>
+<tr><td class="l">P14</td><td class="l">存在一个审计率门槛 <i>q</i>*∈(0,1)：低于它，对账不如不整合（第 11.6 节）</td><td class="l">正确率—审计率曲线的交叉点</td><td class="l">交叉点存在且严格落在 (0,1) 内</td><td class="l">1 年内（独立复现）</td><td class="l">整合策略差异；置信度判据的宽严</td></tr>
+<tr><td class="l">P15</td><td class="l">整合周期必须短于被整合对象的变化周期（第 11.6 节）</td><td class="l">正确率随 <i>k</i> 的曲线；变化时间常数 <i>L</i></td><td class="l"><i>k</i>≫<i>L</i> 一侧正确率显著下降</td><td class="l">1 年内（独立复现）</td><td class="l">“变化”的操作定义；触达频率</td></tr>
 </table>
-<h4>D.4　复算清单</h4>
-<p>在引用本书任何一个数字之前，请逐项核对：脚本能否跑通（<code>analysis/exp_memory.py</code>）、参数与种子是否公开（本附录）、原始数据是否列出（上表）、偏差与失败是否写明（本附录末）、以及“算的／引的／画的”是否分开（第 19 章）。<b>五项全中，数字才可以被当作证据；不到三项，请只当作作者的看法。</b></p>
-<p>最后一句：本书的实验都只支持“在设定模型内”的结论。它们能校准直觉，不能替代人类实验——<b>而“不能替代”这四个字，正是这本书最想让人记住的边界。</b></p>
+<div class="datasrc"><b>性质：</b>追加登记。<b>数据来源：</b>本书登记，判据与指标沿用 <code>analysis/PREREG_exp_dream.md</code>，未事后修改（本书构造 C）。<b>注释：</b>三条都写在实验之后，但判据与指标沿用第 11 章的预注册协议（<code>analysis/PREREG_exp_dream.md</code>），未事后修改。<b>它们与 P9 不是一回事</b>：P9 要求真实系统的泛化与遗忘数据，P13—P15 只要求一个可控的替身世界。</div>
 
+<table class="nat">
+<caption class="cap"><b>表 D.3　当日核对（2026-11-12，替身实验，机制层）</b></caption>
+<tr><th class="l">编号</th><th class="l">观测</th><th class="l">四态</th><th class="l">说明</th></tr>
+<tr><td class="l">P13</td><td class="l">Δ<i>a</i> ≈ 0.159<i>ρ</i>（<i>ρ</i> 从 0.1 到 1.0）</td><td class="l"><b>部分命中</b></td><td class="l">线性成立；但系数只有上界 <i>ρ</i>(1−<i>a</i><sub>merge</sub>) 的四成，低 <i>ρ</i> 端偏低（<i>ρ</i>=0.1 时增益仅 0.019）</td></tr>
+<tr><td class="l">P14</td><td class="l">交叉点 <i>q</i>*≈0.10</td><td class="l"><b>部分命中</b></td><td class="l">门槛存在但很浅：<i>q</i>=0.1 已越过基线，此后近似对数上升。真实系统中整合有代价，门槛应更靠右——这一条待 P9 类实验</td></tr>
+<tr><td class="l">P15</td><td class="l"><i>k</i>=1→32，正确率 0.933→0.656，<i>L</i>≈8.3</td><td class="l"><b>部分命中</b></td><td class="l">方向成立且单调；但<b>没有内点最优</b>，故“最优整合预算”仍是未检验项，本书不据此宣称它成立</td></tr>
+</table>
+<div class="datasrc"><b>性质：</b>裁决记录。<b>数据来源：</b><code>analysis/exp_dream.py</code> 的输出，参数与种子见 <code>data/exp_dream.json</code>（本书构造 C，机制模拟）。<b>注释：</b>三条均为“部分命中”，不是“命中”——<b>机制层的部分命中不能升格为现象层的证据</b>。P9 的状态不变：已登记，待核对。本节的结论是一句话：<b>本书第一次有了可以在书内核对、而不是等外部世界来裁决的条目；它的价值不在“我证明了”，而在“我当场把判据交出去了”。</b></div>
