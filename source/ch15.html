@@ -34,9 +34,9 @@
 
 <p>自由能原理（FEP）说，系统通过最小化变分自由能 <i>F</i> 来感知与行动：</p>
 
-<div class="eq"><span class="body"><math display="block"><mi>F</mi><mo>=</mo><msub><mi>D</mi><mi mathvariant="normal">KL</mi></msub><mo>[</mo><mi>q</mi><mo>(</mo><mi>s</mi><mo>|</mo><mi>o</mi><mo>)</mo><mi>‖</mi><mi>p</mi><mo>(</mo><mi>s</mi><mo>|</mo><mi>o</mi><mo>)</mo><mo>]</mo><mo>−</mo><msub><mi mathvariant="bold">E</mi><mi>q</mi></msub><mo>[</mo><mi mathvariant="normal">ln</mi><mi>p</mi><mo>(</mo><mi>o</mi><mo>|</mo><mi>s</mi><mo>)</mo><mo>]</mo></math></span><span class="num">(16.1)</span></div>
+<div class="eq"><span class="body"><math display="block"><mi>F</mi><mo>=</mo><msub><mi>D</mi><mi mathvariant="normal">KL</mi></msub><mo>[</mo><mi>q</mi><mo>(</mo><mi>s</mi><mo>|</mo><mi>o</mi><mo>)</mo><mi>‖</mi><mi>p</mi><mo>(</mo><mi>s</mi><mo>|</mo><mi>o</mi><mo>)</mo><mo>]</mo><mo>−</mo><msub><mi mathvariant="bold">E</mi><mi>q</mi></msub><mo>[</mo><mi mathvariant="normal">ln</mi><mi>p</mi><mo>(</mo><mi>o</mi><mo>|</mo><mi>s</mi><mo>)</mo><mo>]</mo></math></span><span class="num">(15.1)</span></div>
 
-<p>式(16.1)的两项分别是“复杂性代价”与“准确性收益”。它与 IB 的相似是明显的，但二者优化的是不同的量：IB 权衡<b>输入信息</b>与<b>任务相关性</b>；FEP 权衡<b>模型复杂性</b>与<b>数据拟合</b>。</p>
+<p>式(15.1)的两项分别是“复杂性代价”与“准确性收益”。它与 IB 的相似是明显的，但二者优化的是不同的量：IB 权衡<b>输入信息</b>与<b>任务相关性</b>；FEP 权衡<b>模型复杂性</b>与<b>数据拟合</b>。</p>
 
 <table class="nat">
 <caption class="cap"><b>表 15.1　信息瓶颈与自由能原理的分工</b></caption>
@@ -57,9 +57,9 @@
 
 <p>把 RL 与 IB 合并，可以得到一个更完整的目标：</p>
 
-<div class="eq"><span class="body"><math display="block"><msub><mi mathvariant="normal">max</mi><mi>Z</mi></msub><mo>[</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>R</mi><mo>|</mo><mi>X</mi><mo>)</mo><mo>−</mo><mi>β</mi><mo>·</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>X</mi><mo>)</mo><mo>]</mo></math></span><span class="num">(16.2)</span></div>
+<div class="eq"><span class="body"><math display="block"><msub><mi mathvariant="normal">max</mi><mi>Z</mi></msub><mo>[</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>R</mi><mo>|</mo><mi>X</mi><mo>)</mo><mo>−</mo><mi>β</mi><mo>·</mo><mi>I</mi><mo>(</mo><mi>Z</mi><mo>;</mo><mi>X</mi><mo>)</mo><mo>]</mo></math></span><span class="num">(15.2)</span></div>
 
-<p>式(16.2)说：表示应当保留“对获得奖励有用”的信息，并压缩其余。它把“什么值得记”从一个外部给定的量，变成了由奖励结构内生决定的量。<b>这一步极大地增强了框架的解释力：不同的智能体因为奖励不同，会有不同的遗忘模式。</b></p>
+<p>式(15.2)说：表示应当保留“对获得奖励有用”的信息，并压缩其余。它把“什么值得记”从一个外部给定的量，变成了由奖励结构内生决定的量。<b>这一步极大地增强了框架的解释力：不同的智能体因为奖励不同，会有不同的遗忘模式。</b></p>
 
 <p>RL 还给了梦一个新的解释：如果梦是“在想象中的奖励下演练”，那么它同时解释了梦的情感性（奖励的代理）与梦的探索性（新策略的排练）。这个解释仍然属于 C 级，但它比“梦只是巩固”多了一点：<b>它说明了系统为什么愿意在梦中付出“与现实脱节”的代价。</b></p>
 
@@ -77,9 +77,9 @@
 
 <p>预测加工的核心是<b>最小化预测误差</b>：</p>
 
-<div class="eq"><span class="body"><math display="block"><msub><mi mathvariant="normal">min</mi><mi>ŝ</mi></msub><mi mathvariant="bold">E</mi><mo>[</mo><mi>‖</mi><mi>o</mi><mo>−</mo><mi>g</mi><mo>(</mo><mi>ŝ</mi><mo>)</mo><mi>‖</mi><mi>²</mi><mo>]</mo><mo>+</mo><mi>λ</mi><mo>·</mo><mtext>复杂度</mtext><mo>(</mo><mi>ŝ</mi><mo>)</mo></math></span><span class="num">(16.3)</span></div>
+<div class="eq"><span class="body"><math display="block"><msub><mi mathvariant="normal">min</mi><mi>ŝ</mi></msub><mi mathvariant="bold">E</mi><mo>[</mo><mi>‖</mi><mi>o</mi><mo>−</mo><mi>g</mi><mo>(</mo><mi>ŝ</mi><mo>)</mo><mi>‖</mi><mi>²</mi><mo>]</mo><mo>+</mo><mi>λ</mi><mo>·</mo><mtext>复杂度</mtext><mo>(</mo><mi>ŝ</mi><mo>)</mo></math></span><span class="num">(15.3)</span></div>
 
-<p>主动推理把它升级为<b>期望自由能</b>最小化：<i>G</i> = 复杂性 + 期望惊异 − 信息增益。把式(16.3)与式(4.1)并置，可以看到二者共享同一个“压缩——保真”的骨架：</p>
+<p>主动推理把它升级为<b>期望自由能</b>最小化：<i>G</i> = 复杂性 + 期望惊异 − 信息增益。把式(15.3)与式(4.1)并置，可以看到二者共享同一个“压缩——保真”的骨架：</p>
 
 <table class="nat">
 <caption class="cap"><b>表 15.2　信息瓶颈与预测加工的形式对照</b></caption>
@@ -137,7 +137,7 @@
 <div class="note"><b>本章的关键产出（保底／有条件／推测）</b>
 <ul>
 <li><b>保底（可直接使用）：</b>IB、FEP、RL 分别回答压缩、行动、重要性三个不同问题；它们不是竞争关系。［论证，A／甲］</li>
-<li><b>有条件（综合）：</b>式(16.2)给出“奖励定义相关性”的合并目标，增强了框架的解释力。［论证，B／乙］</li>
+<li><b>有条件（综合）：</b>式(15.2)给出“奖励定义相关性”的合并目标，增强了框架的解释力。［论证，B／乙］</li>
 <li><b>推测：</b>“梦＝想象奖励下的演练”是一个可检验的假说，但当前证据为 C 级。［假说，C／丙］</li>
 </ul></div>
 
@@ -162,7 +162,7 @@
 <li>对话要求说清依赖、偏离与对方不能回答的问题，而不只是引用。</li>
 <li>本书依赖 IB 的压缩—相关性形式，但在时间、内源计算与吸引子三处超出它。</li>
 <li>本书借用 FEP 的惊异最小化与行动观，但在“探索是否需要高惊异”上与它分歧。</li>
-<li>RL 补上了本书曾经的缺口：相关性由奖励内生决定；合并目标见式(16.2)。</li>
+<li>RL 补上了本书曾经的缺口：相关性由奖励内生决定；合并目标见式(15.2)。</li>
 <li>三框架是分工而非竞争：压缩、惊异、奖励，各守其域。</li>
 </ol>
 
