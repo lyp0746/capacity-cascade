@@ -824,13 +824,11 @@
       "ch18.html",
       "ch18.html"
     ],
-    "2.1": [
-      "ch02.html"
-    ],
     "3.1": [
       "ch03.html"
     ],
     "4.1": [
+      "ch02.html",
       "ch04.html",
       "ch04.html",
       "ch04.html",
@@ -873,9 +871,7 @@
       "ch08.html"
     ]
   },
-  "A2_refs_missing_def": [
-    "2.1"
-  ],
+  "A2_refs_missing_def": [],
   "A2_continuity": {
     "ch03.html": {
       "numbers": [
@@ -2265,6 +2261,7 @@
       "ch11.html"
     ],
     "4.1": [
+      "ch02.html",
       "ch04.html",
       "ch15.html"
     ],
